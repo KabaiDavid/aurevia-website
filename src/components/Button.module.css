@@ -1,0 +1,150 @@
+.button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  height: 54px;
+  padding: 0 26px;
+  overflow: hidden;
+  isolation: isolate;
+  font-family: var(--font-sans);
+  font-stretch: 112%;
+  font-weight: 620;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition:
+    color 0.5s var(--ease-out),
+    border-color 0.5s var(--ease-out);
+}
+.lg {
+  height: 64px;
+  padding: 0 34px;
+  font-size: 14px;
+}
+.button:disabled {
+  opacity: 0.55;
+  pointer-events: none;
+}
+.button[aria-disabled='true'] {
+  opacity: 0.7;
+  cursor: progress;
+}
+
+/* Fill that rises on hover */
+.fill {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  transform: translateY(101%);
+  transition: transform 0.65s var(--ease-out);
+}
+
+/* Rolling label: the copy slides up while a duplicate rises in */
+.label {
+  position: relative;
+  display: inline-flex;
+  overflow: hidden;
+}
+.text {
+  display: inline-block;
+  transition: transform 0.6s var(--ease-out);
+}
+.text::after {
+  content: attr(data-text);
+  position: absolute;
+  left: 0;
+  top: 100%;
+}
+.icon {
+  display: inline-flex;
+  transition: transform 0.6s var(--ease-out);
+}
+@media (hover: hover) {
+  .button:hover .text {
+    transform: translateY(-100%);
+  }
+  .button:hover .fill {
+    transform: translateY(0);
+  }
+  .button:hover .icon {
+    transform: translateX(4px);
+  }
+}
+
+/* Solid — platinum plate, electric fill */
+.solid {
+  background: var(--platinum);
+  color: var(--obsidian);
+}
+.solid .fill {
+  background: linear-gradient(180deg, #ffffff, #dfe7ff);
+  box-shadow: inset 0 1px 0 var(--blue);
+}
+.solid::after {
+  /* a slow sheen across the plate */
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(105deg, transparent 35%, rgb(255 255 255 / 0.85) 50%, transparent 65%);
+  transform: translateX(-120%);
+  animation: sheen 6s var(--ease-in-out) 2.4s infinite;
+}
+@keyframes sheen {
+  0%,
+  70% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(120%);
+  }
+}
+
+/* Line — hairline frame, platinum fill */
+.line {
+  color: var(--platinum);
+  box-shadow: inset 0 0 0 1px var(--line-strong);
+}
+.line .fill {
+  background: var(--platinum);
+}
+@media (hover: hover) {
+  .line:hover {
+    color: var(--obsidian);
+  }
+}
+
+/* Quiet — text with a drawn underline */
+.quiet {
+  height: auto;
+  padding: 6px 0;
+  color: var(--platinum);
+  overflow: visible;
+}
+.quiet .fill {
+  inset: auto 0 0 0;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0.28);
+  transform-origin: left;
+  transition: transform 0.7s var(--ease-out);
+}
+@media (hover: hover) {
+  .quiet:hover .fill {
+    transform: scaleX(1);
+  }
+}
+
+@media (max-width: 520px) {
+  .button {
+    height: 52px;
+    padding: 0 22px;
+  }
+  .lg {
+    height: 58px;
+    padding: 0 26px;
+  }
+}

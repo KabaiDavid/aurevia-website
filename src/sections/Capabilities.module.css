@@ -1,0 +1,269 @@
+/* ── 03 Capabilities ──────────────────────────────────────────────── */
+
+.section {
+  position: relative;
+  padding-bottom: clamp(80px, 14vh, 180px);
+  background:
+    linear-gradient(180deg, var(--obsidian) 0%, var(--obsidian-2) 30%, var(--obsidian-2) 70%, var(--obsidian) 100%);
+}
+
+.head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 420px);
+  grid-template-areas:
+    'label label'
+    'title intro';
+  align-items: end;
+  gap: clamp(20px, 3vh, 32px) 64px;
+  padding-top: clamp(110px, 16vh, 200px);
+  padding-bottom: clamp(48px, 9vh, 110px);
+}
+.head > :first-child {
+  grid-area: label;
+}
+.title {
+  grid-area: title;
+  font-stretch: 125%;
+  font-weight: 760;
+  /* capped so the longest word, "CAPABILITIES" (about 7.1em), always fits */
+  font-size: min(clamp(44px, 7.4vw, 140px), calc((100vw - 2 * var(--pad)) / 7.3));
+  line-height: 0.86;
+  letter-spacing: -0.045em;
+  text-transform: uppercase;
+  color: var(--platinum);
+}
+.intro {
+  grid-area: intro;
+  color: var(--silver);
+  font-size: clamp(16px, 1.15vw, 18px);
+  padding-bottom: 0.4em;
+}
+
+.body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: clamp(40px, 6vw, 110px);
+  align-items: start;
+}
+
+/* ── The index ────────────────────────────────────────────────────── */
+.list {
+  counter-reset: none;
+  border-top: 1px solid var(--line);
+}
+.item {
+  position: relative;
+  padding: clamp(36px, 7vh, 72px) 0;
+  border-bottom: 1px solid var(--line);
+}
+.item::before {
+  /* a line of light along the active item */
+  content: '';
+  position: absolute;
+  left: 0;
+  top: -1px;
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, var(--blue), var(--blue-hi) 40%, transparent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 1s var(--ease-out);
+}
+.item[data-active]::before {
+  transform: scaleX(1);
+}
+.itemHead {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr);
+  align-items: baseline;
+}
+.index {
+  color: var(--titanium);
+  transition: color 0.6s var(--ease-out);
+}
+.item[data-active] .index {
+  color: var(--blue-hi);
+}
+.itemTitle {
+  font-stretch: 118%;
+  font-weight: 700;
+  font-size: clamp(26px, 2.6vw, 48px);
+  line-height: 0.96;
+  letter-spacing: -0.032em;
+  text-transform: uppercase;
+  color: var(--titanium);
+  transition: color 0.6s var(--ease-out);
+}
+.item[data-active] .itemTitle {
+  color: var(--platinum);
+}
+.itemBody {
+  display: grid;
+  gap: 16px;
+  padding: 22px 0 0 52px;
+  opacity: 0.4;
+  transition: opacity 0.6s var(--ease-out);
+}
+.item[data-active] .itemBody {
+  opacity: 1;
+}
+.line {
+  font-stretch: 104%;
+  font-weight: 560;
+  font-size: clamp(17px, 1.3vw, 21px);
+  line-height: 1.35;
+  color: var(--platinum);
+}
+.desc {
+  max-width: 52ch;
+  color: var(--silver);
+}
+.deliverables {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 24px;
+  margin-top: 8px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  line-height: 1.5;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--silver);
+}
+.deliverables li {
+  position: relative;
+  padding-left: 18px;
+}
+.deliverables li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 8px;
+  height: 1px;
+  background: var(--blue-hi);
+}
+
+/* ── The stage ────────────────────────────────────────────────────── */
+.stage {
+  position: relative;
+  height: 100%;
+}
+.sticky {
+  position: sticky;
+  top: calc(var(--nav-h) + 28px);
+  display: grid;
+  gap: 18px;
+}
+.frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1.04;
+  max-height: calc(100svh - var(--nav-h) - 140px);
+  background:
+    radial-gradient(80% 60% at 50% 40%, rgb(59 123 255 / 0.07), transparent 70%),
+    var(--graphite-1);
+  box-shadow: inset 0 0 0 1px var(--line);
+  overflow: hidden;
+}
+.layer {
+  position: absolute;
+  inset: 0;
+}
+.canvas {
+  width: 100%;
+  height: 100%;
+}
+.frameIndex,
+.frameTitle {
+  position: absolute;
+  z-index: 2;
+  color: var(--titanium);
+  pointer-events: none;
+}
+.frameIndex {
+  left: 18px;
+  top: 16px;
+  color: var(--blue-hi);
+}
+.frameTitle {
+  right: 18px;
+  top: 16px;
+  max-width: 60%;
+  text-align: right;
+}
+.cornerTL,
+.cornerBR {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+}
+.cornerTL {
+  left: -1px;
+  bottom: -1px;
+  border-left: 1px solid var(--platinum);
+  border-bottom: 1px solid var(--platinum);
+}
+.cornerBR {
+  right: -1px;
+  bottom: -1px;
+  border-right: 1px solid var(--platinum);
+  border-bottom: 1px solid var(--platinum);
+}
+.caption {
+  color: var(--titanium);
+  max-width: 52ch;
+}
+
+.inline {
+  position: relative;
+  display: grid;
+  gap: 12px;
+  margin: 24px 0 4px;
+}
+.inline .canvas {
+  aspect-ratio: 4 / 3;
+  height: auto;
+  background: var(--graphite-1);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+
+@media (max-width: 1100px) {
+  .head {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'label' 'title' 'intro';
+  }
+  .deliverables {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 820px) {
+  .body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .itemHead {
+    grid-template-columns: 40px minmax(0, 1fr);
+  }
+  .itemBody {
+    padding-left: 0;
+    opacity: 1;
+  }
+  .itemTitle {
+    color: var(--platinum);
+  }
+  .item::before {
+    transform: scaleX(1);
+    background: linear-gradient(90deg, var(--blue), transparent 50%);
+  }
+  .deliverables {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .deliverables {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -1,0 +1,14 @@
+.label {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--silver);
+}
+.index {
+  color: var(--blue-hi);
+}
+.rule {
+  width: 42px;
+  height: 1px;
+  background: var(--line-strong);
+}

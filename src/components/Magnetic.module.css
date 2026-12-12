@@ -1,0 +1,7 @@
+.magnetic {
+  display: inline-flex;
+  /* a slightly larger field than the element itself */
+  padding: 14px;
+  margin: -14px;
+  will-change: transform;
+}

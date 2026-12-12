@@ -1,0 +1,140 @@
+/* ── 08 Footer ────────────────────────────────────────────────────── */
+
+.footer {
+  position: relative;
+  padding-top: clamp(80px, 12vh, 140px);
+  background: linear-gradient(180deg, var(--obsidian), #020304);
+  border-top: 1px solid var(--line);
+  overflow: clip;
+}
+
+.top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) repeat(3, minmax(0, 1fr));
+  gap: 48px clamp(28px, 4vw, 72px);
+}
+.lead {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: 32px;
+}
+.manifesto {
+  max-width: 16ch;
+  font-stretch: 112%;
+  font-weight: 640;
+  font-size: clamp(28px, 2.8vw, 48px);
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  color: var(--platinum);
+}
+.col {
+  display: grid;
+  align-content: start;
+  gap: 18px;
+}
+.colTitle {
+  color: var(--titanium);
+}
+.col ul {
+  display: grid;
+  gap: 8px;
+}
+.link {
+  position: relative;
+  display: inline-block;
+  color: var(--silver);
+  font-size: 15px;
+  line-height: 1.5;
+  transition: color 0.4s var(--ease-out);
+  overflow-wrap: anywhere;
+}
+.link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 1px;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.6s var(--ease-out);
+}
+@media (hover: hover) {
+  .link:hover {
+    color: var(--platinum);
+  }
+  .link:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+}
+
+.wordmark {
+  margin-top: clamp(64px, 12vh, 140px);
+  padding-inline: calc(var(--pad) * 0.5);
+  overflow: hidden;
+}
+.wordmark svg {
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+}
+.wordmark text {
+  font-family: var(--font-sans);
+  font-stretch: 125%;
+  font-weight: 800;
+  font-size: 196px;
+  letter-spacing: -0.02em;
+}
+
+.bottom {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 16px 40px;
+  padding-block: 22px 28px;
+  border-top: 1px solid var(--line);
+  color: var(--titanium);
+}
+.made {
+  color: var(--titanium);
+}
+.top_ {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--platinum);
+}
+.up {
+  display: inline-flex;
+  transform: rotate(-90deg);
+  transition: transform 0.6s var(--ease-out);
+}
+@media (hover: hover) {
+  .top_:hover .up {
+    transform: rotate(-90deg) translateX(3px);
+  }
+}
+
+@media (max-width: 1100px) {
+  .top {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .lead {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 640px) {
+  .top {
+    grid-template-columns: 1fr 1fr;
+  }
+  .col:last-child {
+    grid-column: 1 / -1;
+  }
+  .bottom {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: start;
+  }
+}

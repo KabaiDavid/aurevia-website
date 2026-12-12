@@ -1,0 +1,49 @@
+{
+  "width": 1600,
+  "height": 1600,
+  "avif": [
+    {
+      "src": "/hero/poster-640.2385c255da.avif",
+      "width": 640,
+      "bytes": 15571
+    },
+    {
+      "src": "/hero/poster-960.b3ff056d76.avif",
+      "width": 960,
+      "bytes": 25721
+    },
+    {
+      "src": "/hero/poster-1280.b258759f16.avif",
+      "width": 1280,
+      "bytes": 36670
+    },
+    {
+      "src": "/hero/poster-1600.8cb2d0cea9.avif",
+      "width": 1600,
+      "bytes": 49234
+    }
+  ],
+  "webp": [
+    {
+      "src": "/hero/poster-640.1fbe0741f7.webp",
+      "width": 640,
+      "bytes": 26354
+    },
+    {
+      "src": "/hero/poster-960.388bb1d41b.webp",
+      "width": 960,
+      "bytes": 44644
+    },
+    {
+      "src": "/hero/poster-1280.e90c574efb.webp",
+      "width": 1280,
+      "bytes": 63028
+    },
+    {
+      "src": "/hero/poster-1600.88f3e735b8.webp",
+      "width": 1600,
+      "bytes": 80828
+    }
+  ],
+  "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAADQBACdASoYABgAPu1ur1IppiQiqAgBMB2JQBibAiOeqAWXIKZM54nXZbvgIT5QAAD+9Bv3wicZswcLEyoaZBVoPEmO2KJDrf/15KU40Zh9DrfgwXs+uJ3GKSbciXzr49edFGw8ar7klPyZJCmSlu241vpxwlSoAAA="
+}

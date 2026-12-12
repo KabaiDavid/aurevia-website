@@ -1,0 +1,983 @@
+{
+  "8020-at-kaelins": {
+    "desktop": {
+      "width": 2880,
+      "height": 1800,
+      "avif": [
+        {
+          "src": "/work/8020-at-kaelins/desktop-640.85287de7fc.avif",
+          "width": 640,
+          "bytes": 24801
+        },
+        {
+          "src": "/work/8020-at-kaelins/desktop-1024.c8c1066c99.avif",
+          "width": 1024,
+          "bytes": 50066
+        },
+        {
+          "src": "/work/8020-at-kaelins/desktop-1600.a38a8cbb29.avif",
+          "width": 1600,
+          "bytes": 86929
+        },
+        {
+          "src": "/work/8020-at-kaelins/desktop-2400.d1ea937eed.avif",
+          "width": 2400,
+          "bytes": 134409
+        }
+      ],
+      "webp": [
+        {
+          "src": "/work/8020-at-kaelins/desktop-640.ee889bc04f.webp",
+          "width": 640,
+          "bytes": 36034
+        },
+        {
+          "src": "/work/8020-at-kaelins/desktop-1024.e1fa4a854a.webp",
+          "width": 1024,
+          "bytes": 76192
+        },
+        {
+          "src": "/work/8020-at-kaelins/desktop-1600.8e1c857d7e.webp",
+          "width": 1600,
+          "bytes": 129364
+        },
+        {
+          "src": "/work/8020-at-kaelins/desktop-2400.e508fe605c.webp",
+          "width": 2400,
+          "bytes": 199850
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAwCdASoYAA8APu1iqk2ppaQiMAgBMB2JZwC/OBjlNyMvJrfHGWAAAP7sDtDw/8R+qmvscwxmQcxWlnexkvHMt8pH0PZhmUPW803gAT2QNXoM0WAAAA=="
+    },
+    "mobile": {
+      "width": 1170,
+      "height": 2532,
+      "avif": [
+        {
+          "src": "/work/8020-at-kaelins/mobile-390.a4cb6fd960.avif",
+          "width": 390,
+          "bytes": 27503
+        },
+        {
+          "src": "/work/8020-at-kaelins/mobile-780.d274df8787.avif",
+          "width": 780,
+          "bytes": 69046
+        }
+      ],
+      "webp": [
+        {
+          "src": "/work/8020-at-kaelins/mobile-390.6b081dde48.webp",
+          "width": 390,
+          "bytes": 41338
+        },
+        {
+          "src": "/work/8020-at-kaelins/mobile-780.3d3131a1b4.webp",
+          "width": 780,
+          "bytes": 104862
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAACwBgCdASoYADQAPulgqE2pJaQiM/ZqqSAdCWMAvzgRqDMVy6LasOV4ue5tHYP1H5OitzaK79TznEi/oI4xwAD9nTBnKx4Lvkd+yVXYEeR0FcYu9nvvo1bMWwCOOWmy3U3X0a3coNG4zK4R29fLA0YiSsBIjX0o2RJdGdYBU0C1bclFA5zmizP64IWDQV7kn+Q03stvpbh/blMlJ0M2ICZtszwD0k6qh048VSVguNGCXTQqvZHlfIN3Qfuox22VEnsKvrC+fkEgAAAA"
+    },
+    "page": {
+      "width": 1440,
+      "height": 7200,
+      "avif": [
+        {
+          "src": "/work/8020-at-kaelins/page-760.978008b485.avif",
+          "width": 760,
+          "bytes": 93135
+        },
+        {
+          "src": "/work/8020-at-kaelins/page-1200.f98abc58c6.avif",
+          "width": 1200,
+          "bytes": 171889
+        }
+      ],
+      "webp": [
+        {
+          "src": "/work/8020-at-kaelins/page-760.04c6e847cc.webp",
+          "width": 760,
+          "bytes": 143348
+        },
+        {
+          "src": "/work/8020-at-kaelins/page-1200.8406b1bd23.webp",
+          "width": 1200,
+          "bytes": 263494
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRmwBAABXRUJQVlA4IGABAAAQCgCdASoYAHgAPu1ipk2ppaMiM/TaqTAdiWUAzNA5uTSR5I0dU3ReiF9Q8EVDU+NKtQIqkWdzteSaA32tdZEYL5IcTQzzzT1+YRbjYnxiJEcA24xTLsQnKAD+8OqaFbzWNnOXB6+WZA4ziI1n8dmBqrwmizNmGZp5SkAhVam4/FosHnLrjS1/WqtwW0YVELZNB0D/MjWXLr0Riso6q3FpH+XK6vpWr/C7gQdoIOEK25JyVtSzN93m4rBB3OXu0gpxJhSC2U8kY8dulLYa/88tYH6Mk9L/fe6rAQ432iqzfRK4n6HvRmMGJCCD05MFjWFVoV0ljnkpdpV8WuqEOhhebR3l+FEV8qo62FrWBlYsVHapAM/tgmrPHiCEn5050UJEHrkd/icrgQQo8egAnpM+ojPavzbPDDdeH4MLyD6CZRfcbkVeL/ImxuND+08Dptme3Dr5sFF+VeA6y9T+yAAA"
+    }
+  },
+  "bucks-moon-garden": {
+    "desktop": {
+      "width": 2880,
+      "height": 1800,
+      "avif": [
+        {
+          "src": "/work/bucks-moon-garden/desktop-640.6c30e202fc.avif",
+          "width": 640,
+          "bytes": 16000
+        },
+        {
+          "src": "/work/bucks-moon-garden/desktop-1024.5138674cb1.avif",
+          "width": 1024,
+          "bytes": 28632
+        },
+        {
+          "src": "/work/bucks-moon-garden/desktop-1600.cc7ddc3447.avif",
+          "width": 1600,
+          "bytes": 48831
+        },
+        {
+          "src": "/work/bucks-moon-garden/desktop-2400.7a81ca7d99.avif",
+          "width": 2400,
+          "bytes": 76030
+        }
+      ],
+      "webp": [
+        {
+          "src": "/work/bucks-moon-garden/desktop-640.5f6ab66fa2.webp",
+          "width": 640,
+          "bytes": 18614
+        },
+        {
+          "src": "/work/bucks-moon-garden/desktop-1024.a7d57db5e0.webp",
+          "width": 1024,
+          "bytes": 34428
+        },
+        {
+          "src": "/work/bucks-moon-garden/desktop-1600.eb2b9419cb.webp",
+          "width": 1600,
+          "bytes": 58474
+        },
+        {
+          "src": "/work/bucks-moon-garden/desktop-2400.56ccff8f94.webp",
+          "width": 2400,
+          "bytes": 94260
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAwBACdASoYAA8APu1mqk4ppaOiMAgBMB2JQBUeg9LnQjQeVxV4xjb47uQA/ujw8ebSxT5P5WKdtCyEkMDoNLtBuHWrmQqaaH8cqklaRaBVWXJDPHMygoJf4Rgp5tmEAJ0hnAAA"
+    },
+    "mobile": {
+      "width": 1170,
+      "height": 2532,
+      "avif": [
+        {
+          "src": "/work/bucks-moon-garden/mobile-390.3e16bf6632.avif",
+          "width": 390,
+          "bytes": 14251
+        },
+        {
+          "src": "/work/bucks-moon-garden/mobile-780.d7c3f51542.avif",
+          "width": 780,
+          "bytes": 31273
+        }
+      ],
+      "webp": [
+        {
+          "src": "/work/bucks-moon-garden/mobile-390.f8706dbcb1.webp",
+          "width": 390,
+          "bytes": 17668
+        },
+        {
+          "src": "/work/bucks-moon-garden/mobile-780.5fd33881d8.webp",
+          "width": 780,
+          "bytes": 39906
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAACwBgCdASoYADQAPu1kq04ppaQiMBQMATAdiWUAxCQs/d1qfHMc/qLeIJsTaOrqUmFLwxB2cfTuxM49PwREAAD+5O2DrqgHhJFMspdEEJiiDyHCS2wH/5PeghKTuqEQI42s4zm7YslPD8dkN0F82NYsXaeCMcRP0bHed/ngS93G58MSHsqgFjw2aVuwHW+SFztFve1kd/Q6fAZ9yUN67Zd1Arn3bjjdfzhjqmqiTwLwDDKtgSdID4AA"
+    },
+    "page": {
+      "width": 1440,
+      "height": 7200,
+      "avif": [
+        {
+          "src": "/work/bucks-moon-garden/page-760.7bbb7ab534.avif",
+          "width": 760,
+          "bytes": 106259
+        },
+        {
+          "src": "/work/bucks-moon-garden/page-1200.7109f78730.avif",
+          "width": 1200,
+          "bytes": 199261
+        }
+      ],
+      "webp": [
+        {
+          "src": "/work/bucks-moon-garden/page-760.abd44ef30e.webp",
+          "width": 760,
+          "bytes": 149442
+        },
+        {
+          "src": "/work/bucks-moon-garden/page-1200.7850a405ff.webp",
+          "width": 1200,
+          "bytes": 281008
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRqgBAABXRUJQVlA4IJwBAACwCwCdASoYAHgAPt1gqE2opiQiM/ZtURAbiWMAxiWsnC0LTCplopIUPeitByhSCDpmdAcj7/bxZc65ZeUZ9t6yYrk6Hj6zglm37tybv5+oexKJoXqmO1XyCU4BKV+DvvwnGuze54AA/uv/I6nNtWhZJRONbXP/ocoWISfbmMDLAdg3eRIBc05qaRxIK0zqGi3598bFWbRdZtsI3iKAbQ+EiIA+f+mOhfyh+SPq0KShC6XOL6ZEnsoFTeRFY+F5E0CGIe+ywNDQDSuKxXCNlPMcDKP5Z+qEZIaaVAy1u8OssNxsySShpJpZSNRfUZBOGm2oA+TD4wwlgK+oxoez65iwcLX8vALYSXbEQuTS0DFcoKfTkDw4e5ZjQJM0BTOS7Oeq43cJQzAzhzrybXCTJe5YwTNDMu0nNmYjoin/2b05KyHQ5ppepLkaF4bm2KVD09Kob7/fSmIc0gq/SGkvdfqE1Re1n1P+AQSDcfr+X8YFeTIZOutEhvxUGcUWbMXf87R0Dn+l6PFOROoVWnnQM2EbATr97HgbDX1cAAAA"
+    }
+  },
+  "garage-on-market": {
+    "desktop": {
+      "width": 2880,
+      "height": 1800,
+      "avif": [
+        {
+          "src": "/work/garage-on-market/desktop-640.04d46b855d.avif",
+          "width": 640,
+          "bytes": 12545
+        },
+        {
+          "src": "/work/garage-on-market/desktop-1024.c99f9d361c.avif",
+          "width": 1024,
+          "bytes": 22436
+        },
+        {
+          "src": "/work/garage-on-market/desktop-1600.56ad159432.avif",
+          "width": 1600,
+          "bytes": 36276
+        },
+        {
+          "src": "/work/garage-on-market/desktop-2400.7075aaf4cd.avif",
+          "width": 2400,
+          "bytes": 58618
+        }
+      ],
+      "webp": [
+        {
+          "src": "/work/garage-on-market/desktop-640.ffee8818d0.webp",
+          "width": 640,
+          "bytes": 17414
+        },
+        {
+          "src": "/work/garage-on-market/desktop-1024.e414993538.webp",
+          "width": 1024,
+          "bytes": 30978
+        },
+        {
+          "src": "/work/garage-on-market/desktop-1600.709654fdaa.webp",
+          "width": 1600,
+          "bytes": 52124
+        },
+        {
+          "src": "/work/garage-on-market/desktop-2400.23f1ee09fe.webp",
+          "width": 2400,
+          "bytes": 83974
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAQBACdASoYAA8APu1orU2ppqSiMAgBMB2JQAJ4ADfcAmaoA3uyQjje/AD+hBdOHuFDWKDbgrla/UKpfCb0DRsbVrPLwMEeOtBOa7zFB0nAyIXL3aKfjA8V/HS3iPjOJ4u1woEtXAAAAA=="
+    },
+    "mobile": {
+      "width": 1170,
+      "height": 2532,
+      "avif": [
+        {
+          "src": "/work/garage-on-market/mobile-390.f6caa3dba9.avif",
+          "width": 390,
+          "bytes": 17017
+        },
+        {
+          "src": "/work/garage-on-market/mobile-780.ae303d1152.avif",
+          "width": 780,
+          "bytes": 34405
+        }
+      ],
+      "webp": [
+        {
+          "src": "/work/garage-on-market/mobile-390.abe12bc2a7.webp",
+          "width": 390,
+          "bytes": 23504
+        },
+        {
+          "src": "/work/garage-on-market/mobile-780.dca45c5cb0.webp",
+          "width": 780,
+          "bytes": 49918
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRvIAAABXRUJQVlA4IOYAAABwBgCdASoYADQAPuFcqE2opSQiM/ZtURAcCUAZEwdDfUPiOWfDDhk0fhWCAyxE3KQyyNCl3+oFV3WERwAA/uxC6SoXmTr7nR9xWxq8u2eCcFr6qNq/1jaPQz0pdxDyc9UDPwbAGUM4Mor9ABTmlEWPDzNzi7EPCgSCDbX8FSnDeWfB/raACAlnARTiZ6N3ffnIbVWmVYsjpvul4HuwBU1ahQrZzz6maOAgxgHtkOkL8BWBZo7YIfg6LtibY33/mKetbDdUjqBCbshE+YCFy8QV1jHT855abrsFjZIil1MoS8hF7QAAAA=="
+    },
+    "page": {
+      "width": 1440,
+      "height": 7200,
+      "avif": [
+        {
+          "src": "/work/garage-on-market/page-760.65bb7f7797.avif",
+          "width": 760,
+          "bytes": 128964
+        },
+        {
+          "src": "/work/garage-on-market/page-1200.8f6f5b5ef6.avif",
+          "width": 1200,
+          "bytes": 247917
+        }
+      ],
+      "webp": [
+        {
+          "src": "/work/garage-on-market/page-760.2f86776558.webp",
+          "width": 760,
+          "bytes": 209480
+        },
+        {
+          "src": "/work/garage-on-market/page-1200.2e3c0cdfda.webp",
+          "width": 1200,
+          "bytes": 389626
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRkoCAABXRUJQVlA4ID4CAABwDgCdASoYAHgAPuVep02pJSOiM/M+qSAciWIAwrRGz1cZWqf8p6OBvFyMEfCYsDHJhKDzCn4nXtjxNQkYnOPo61hVhFJYZE7gh1QpOkvfQevYMaew+ewTvCeBAZxLwXOc5azSrHnG7+SBbpnDWqgW8rvlfFQwVweXO2lgAP6sbsdZm0gs+cpZUNdyO6AR/jnSaXA7bWHm+73xTcyI3R1ripmhaM+p/11uu+Jww8WbE6zix2rrdb8SVgUL3tiR2nvmd5fu82OOIxerqfxINb4aLQHbtwIHyMKSNO42BXeugHg8Nuj4OriDIbDVEjYy3XeS8QC/SKbq1vLgDjKni9PicaeBCcRNRDsbjKJV+XaDBvzvEF6DkDdGpOA81mAhqviEHe8gIQR7iZQHC3DK4Uh/KBWUg7KnIrvyx/WcVdF1Iy4nOIyBb7WolnJ/w/Wgqn/42DMTd17qhK83ueCafHTLDpPTVUpQifM2hBu3WeaO9eGSgVeEfmEI84EQFA8Ahrc75ce8RDlSShYC96aOM/Qy04OsKKhToVgEJ71sP6dtPJVPwChYC1cS9pd7Z5SKmxj3m4x8V9IZtZScbK1oEai9qp//zaEhDI+xuhGRB83Q6C1TrD82pHksJJpQ4lh8P4a5gcTvhtDoHC7kJdysSjfdoQGiuxwU1h1T6kvSye+VCJIM2tpvizM8XrQq6gxo347EXP6GTHmRI5enpuTjrANbfD2sOYkfRhk0Jakg8NxqN2lgMT3IFq5LiOOIAAAA"
+    }
+  },
+  "grind-burger-kitchen": {
+    "desktop": {
+      "width": 2880,
+      "height": 1800,
+      "avif": [
+        {
+          "src": "/work/grind-burger-kitchen/desktop-640.c634f54cac.avif",
+          "width": 640,
+          "bytes": 9365
+        },
+        {
+          "src": "/work/grind-burger-kitchen/desktop-1024.bf95bbb45b.avif",
+          "width": 1024,
+          "bytes": 16811
+        },
+        {
+          "src": "/work/grind-burger-kitchen/desktop-1600.dd310c4fb8.avif",
+          "width": 1600,
+          "bytes": 27034
+        },
+        {
+          "src": "/work/grind-burger-kitchen/desktop-2400.337096d20a.avif",
+          "width": 2400,
+          "bytes": 40710
+        }
+      ],
+      "webp": [
+        {
+          "src": "/work/grind-burger-kitchen/desktop-640.24409d0013.webp",
+          "width": 640,
+          "bytes": 11654
+        },
+        {
+          "src": "/work/grind-burger-kitchen/desktop-1024.ee79b1b01d.webp",
+          "width": 1024,
+          "bytes": 21228
+        },
+        {
+          "src": "/work/grind-burger-kitchen/desktop-1600.073a23d73a.webp",
+          "width": 1600,
+          "bytes": 34960
+        },
+        {
+          "src": "/work/grind-burger-kitchen/desktop-2400.30a6dbadb2.webp",
+          "width": 2400,
+          "bytes": 53768
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACQAwCdASoYAA8APu1kqU2ppaOiMAgBMB2JZwDCgCHEErzsgH9wAP7sDxtMvkS6gWe3zbVbclFJ64Maiehx2IxYNDLq2lrnpLJW9+ah0yIfU4pAAAA="
+    },
+    "mobile": {
+      "width": 1170,
+      "height": 2532,
+      "avif": [
+        {
+          "src": "/work/grind-burger-kitchen/mobile-390.746366f0ca.avif",
+          "width": 390,
+          "bytes": 15174
+        },
+        {
+          "src": "/work/grind-burger-kitchen/mobile-780.6ec16dd06a.avif",
+          "width": 780,
+          "bytes": 31895
+        }
+      ],
+      "webp": [
+        {
+          "src": "/work/grind-burger-kitchen/mobile-390.64f0377d4e.webp",
+          "width": 390,
+          "bytes": 19682
+        },
+        {
+          "src": "/work/grind-burger-kitchen/mobile-780.5f4e82ee9c.webp",
+          "width": 780,
+          "bytes": 40688
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAACQBgCdASoYADQAPt1ipE2opiOiN/VYARAbiUAZqQi0VQQKDswGWSpLm+v3thFdH1RbxgcieUtQ+P47S2cAAP7myt5nWQRr+92aZ3xO44ny4o4ITYQh3u0Q357+1yvJFdcMHg8Mq0vWj0PNsdr7uxLQjvn/0zubaF6GDB8PpBseJbRIIjHk/IgG8gIhXgUkVN+/p3W+6gIVV+uP96I2ZMkNsUAcg3Kvcvgq+tpylxqV9d7v5b4A10q9kjTO5irNAAA="
+    },
+    "page": {
+      "width": 1440,
+      "height": 7200,
+      "avif": [
+        {
+          "src": "/work/grind-burger-kitchen/page-760.5cd5e6bd7e.avif",
+          "width": 760,
+          "bytes": 91793
+        },
+        {
+          "src": "/work/grind-burger-kitchen/page-1200.3e3b50e045.avif",
+          "width": 1200,
+          "bytes": 157828
+        }
+      ],
+      "webp": [
+        {
+          "src": "/work/grind-burger-kitchen/page-760.228a20302f.webp",
+          "width": 760,
+          "bytes": 133588
+        },
+        {
+          "src": "/work/grind-burger-kitchen/page-1200.b20cddba48.webp",
+          "width": 1200,
+          "bytes": 228308
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRloCAABXRUJQVlA4IE4CAABQDQCdASoYAHgAPu1uq1CppqOiphquITAdiUAYritM5v+Hn7XKSxbaQVoR3t3Xfx3uNncx0rUQVkLixmrigqB57Zmg6wiXb7USw5tJCh3qqX/wiW0+dALT4cMMFyFWxCM7j3tw9h0ctQOvdgUjRQj7DawQAP71jRfFWaYVnI3q+gihf/3Jtt5Mm3S03mSrcw4gpr8EYskfKHb7BLcVgKBf9qO6AICcoScLrRjFJBpeeny7rg7mW2UIq/YEXc2d7Z8KaRyji+WowN4I7mUYv5TawzgNkkZXd1UFBaade0L5ccWNsh9647yusaPiP6wtYVtM9LONnQwVc0fbkJvXNs+VwwBcvFeU25kKjluEL00Lto/D2zUB5X89beJwtolfauth48LGBWlzRCwN1N0cIaATxigug3Exg1KC5cIZpO0dz/X1re7GRlR9VEevwZG7QQ+rzK5RE9RbWQ4zbcYqSfDBeQe65IBHzDf2Fwr4E8p6w2O+bTmWQfPDKKM2Ob+S+O9r7b6YnerqE+PvvHa4ViqslkXCkz+Q4bLrgQ6RTsEna0uVRYBANpQeS/sHXhEa/bbVSdK5Gm6zbZ1UanUVWUG2enUaNTJi2xnAG3yCEvQcK/G1SrhF8hoe3Mwi0OcHKzq+9Anbs4ylsgbyMW4f79YOjNkVMgsEk7axfxfJTzI2Jtod8JO327p5AYr5mrvAGQRpOoZa2b7ls7Xvh0jdkS7FlgWGrvcaYthoaKPSoM2IIKd4k476QzDBIBG68jV6Xvn5vcdsyk8ms46LuQAAAA=="
+    }
+  },
+  "havana-rumba": {
+    "desktop": {
+      "width": 2880,
+      "height": 1800,
+      "avif": [
+        {
+          "src": "/work/havana-rumba/desktop-640.ba5909e6fa.avif",
+          "width": 640,
+          "bytes": 10851
+        },
+        {
+          "src": "/work/havana-rumba/desktop-1024.787c8c9205.avif",
+          "width": 1024,
+          "bytes": 19707
+        },
+        {
+          "src": "/work/havana-rumba/desktop-1600.6dc022aa1c.avif",
+          "width": 1600,
+          "bytes": 33525
+        },
+        {
+          "src": "/work/havana-rumba/desktop-2400.ef6fdf54b4.avif",
+          "width": 2400,
+          "bytes": 51828
+        }
+      ],
+      "webp": [
+        {
+          "src": "/work/havana-rumba/desktop-640.5314ef0560.webp",
+          "width": 640,
+          "bytes": 13800
+        },
+        {
+          "src": "/work/havana-rumba/desktop-1024.d0bed2f3ad.webp",
+          "width": 1024,
+          "bytes": 25136
+        },
+        {
+          "src": "/work/havana-rumba/desktop-1600.ba7d753137.webp",
+          "width": 1600,
+          "bytes": 43140
+        },
+        {
+          "src": "/work/havana-rumba/desktop-2400.9e7fd9e3c2.webp",
+          "width": 2400,
+          "bytes": 69128
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAwCdASoYAA8APu1iqk4ppaQiMAgBMB2JZwC7ACHYK4bp5sr0EgAA/vKd+WyBd9kRngomgeds/yuJF10F7BTKwhl6l7QAAAA="
+    },
+    "mobile": {
+      "width": 1170,
+      "height": 2532,
+      "avif": [
+        {
+          "src": "/work/havana-rumba/mobile-390.f4d255d5fa.avif",
+          "width": 390,
+          "bytes": 15268
+        },
+        {
+          "src": "/work/havana-rumba/mobile-780.7eeb45b844.avif",
+          "width": 780,
+          "bytes": 31107
+        }
+      ],
+      "webp": [
+        {
+          "src": "/work/havana-rumba/mobile-390.5082955228.webp",
+          "width": 390,
+          "bytes": 21430
+        },
+        {
+          "src": "/work/havana-rumba/mobile-780.2e53cee77d.webp",
+          "width": 780,
+          "bytes": 45734
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAAAwBgCdASoYADQAPt1ipU2opiOiM/zKqRAbiWMAxYwhO07DYao9xSwJFAk8i3YkyuPsZA4tbWEcrLQQAP7yvoIKtdZdYxb/c3reER5v+4tpdJVntmAp0GLY5qDpy1aTWskwUTYmfXGsnyWawRQhn5OoC0C5CfT11b4g4Yqs8XmPEedi49sve++iArbavi8EdgCnEJzPPAOscZMBwr050V1aHBpdEE9UHyecoykAAAA="
+    },
+    "page": {
+      "width": 1440,
+      "height": 7200,
+      "avif": [
+        {
+          "src": "/work/havana-rumba/page-760.deafc42b1a.avif",
+          "width": 760,
+          "bytes": 89068
+        },
+        {
+          "src": "/work/havana-rumba/page-1200.7b33f35e02.avif",
+          "width": 1200,
+          "bytes": 159681
+        }
+      ],
+      "webp": [
+        {
+          "src": "/work/havana-rumba/page-760.d51dc0d6e6.webp",
+          "width": 760,
+          "bytes": 129726
+        },
+        {
+          "src": "/work/havana-rumba/page-1200.79e847f6b3.webp",
+          "width": 1200,
+          "bytes": 229134
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRs4BAABXRUJQVlA4IMIBAADwCgCdASoYAHgAPu1krFGppKQjrhJKqTAdiUAYuAsxP/sGPLHETqd9LSoohTZwVm4K8i7PWCXxIUJFAuiD7mJRQyIViL6qbFJbNGf7QGg2TqSANqMD3y0Nzwh61/DHrwAA/vV2/gpyT7RKEQy48FZGeCffrfvGTVzrtwyNex8c8QX+X8IRqEifMtIbh+IzwDuf3PE0WyAz6AHdIlkepMwat46NXNWRaSUxQa6bWfZIvs0VU7LvQ5wX6M6Fi7xXzzv5vXGYvOP5O4SXYVXBTEVNZUm8/hq/bsXbQEQiuoXuzyp20Op4OrCpy0NMdtajA6k7153/3o6dcCyy1+kykzq5hi8ucijUfaLDFcSfnj0hmuXsNKRQD2Me01fbhlwdB7VaxBPi4XlGwSP6z1CzQbd0AHYUVeKt9yNqTcyuR91PXG/b1eE5ikMMuCSdnWSQ+RB9JqOZEpATO5uSfsDvJUSlPt5KaFs7aCush0lblPYfTqZTqulymnaswMUaZTJL7JulkSBv+51jNZbqTaDkSgwz8E7lsZE2yqUhkD9pruPV2IaP2jjze0NQkGzRkcgTPQ0mk0riM5DIhnARM+4xZA6PYAA="
+    }
+  },
+  "molly-malones": {
+    "desktop": {
+      "width": 2880,
+      "height": 1800,
+      "avif": [
+        {
+          "src": "/work/molly-malones/desktop-640.1bf7eee716.avif",
+          "width": 640,
+          "bytes": 20054
+        },
+        {
+          "src": "/work/molly-malones/desktop-1024.6a1406f9f2.avif",
+          "width": 1024,
+          "bytes": 37500
+        },
+        {
+          "src": "/work/molly-malones/desktop-1600.a0f0a94193.avif",
+          "width": 1600,
+          "bytes": 61554
+        },
+        {
+          "src": "/work/molly-malones/desktop-2400.c99366cc7d.avif",
+          "width": 2400,
+          "bytes": 96484
+        }
+      ],
+      "webp": [
+        {
+          "src": "/work/molly-malones/desktop-640.d11adca2bd.webp",
+          "width": 640,
+          "bytes": 27674
+        },
+        {
+          "src": "/work/molly-malones/desktop-1024.3fa03614e3.webp",
+          "width": 1024,
+          "bytes": 49172
+        },
+        {
+          "src": "/work/molly-malones/desktop-1600.47ffc52cae.webp",
+          "width": 1600,
+          "bytes": 82172
+        },
+        {
+          "src": "/work/molly-malones/desktop-2400.d251463076.webp",
+          "width": 2400,
+          "bytes": 131720
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACwAwCdASoYAA8APu1mqk4ppaOiMAgBMB2JYwAAW+uD1U09NP+xAAD+5Z22jRg5RYIDjfS6OdVePRzEOZ8nB3iOJYYduO6LlFpz9ypAaNzZ+G8DzhpOwzL1AAA="
+    },
+    "mobile": {
+      "width": 1170,
+      "height": 2532,
+      "avif": [
+        {
+          "src": "/work/molly-malones/mobile-390.e7716692db.avif",
+          "width": 390,
+          "bytes": 21713
+        },
+        {
+          "src": "/work/molly-malones/mobile-780.cbbfac9d89.avif",
+          "width": 780,
+          "bytes": 48034
+        }
+      ],
+      "webp": [
+        {
+          "src": "/work/molly-malones/mobile-390.541b369390.webp",
+          "width": 390,
+          "bytes": 29348
+        },
+        {
+          "src": "/work/molly-malones/mobile-780.84f021636b.webp",
+          "width": 780,
+          "bytes": 63886
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRvYAAABXRUJQVlA4IOoAAADwBgCdASoYADQAPtlepE2oJaOiN/qoAQAbCWUAw1UrAvQtXJEYg8+T9lWI4zNBmfVGOiFGrCPjhVvjUUhivWZkAP7xc/bvtTR2wKTEp4GpNdCSxeEn5Q2rxifwjb81p0PrZvn86lwNklkQnOWsyb+RJNGricyMnv+Tnt/8FJXfP48EBn96gCl1+He9do4LS/XNbLzYURjdeg6VzpjXo+VksKLgQHww2X0jiRSXwbXT5Yy0fRNEp/fcq8zhjAOt+NobmDxC+1FvFMvIpQgxboO7fLaaqTNBxldQ4PL4idrfhHPoXJtHPKgAAAA="
+    },
+    "page": {
+      "width": 1440,
+      "height": 7200,
+      "avif": [
+        {
+          "src": "/work/molly-malones/page-760.1208df302c.avif",
+          "width": 760,
+          "bytes": 94896
+        },
+        {
+          "src": "/work/molly-malones/page-1200.b742fc5574.avif",
+          "width": 1200,
+          "bytes": 178384
+        }
+      ],
+      "webp": [
+        {
+          "src": "/work/molly-malones/page-760.36439a54a1.webp",
+          "width": 760,
+          "bytes": 142676
+        },
+        {
+          "src": "/work/molly-malones/page-1200.c7d3ae51ce.webp",
+          "width": 1200,
+          "bytes": 268906
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRkwBAABXRUJQVlA4IEABAACQCQCdASoYAHgAPu1oq04ppiQjMfVZITAdiWMAyywMtCYPdPA4PtsfLs9lCWwv16t2PBs2CpqMMV9sZCPJvSA+kurxKu9W7IP/nHDgKgF7NDNy2GgAAP7lnbaNGDlFggPH+JSxPwLpgwWqGxk9YIYzquJDs78cdHrFovWOb8o4whCzOosfPFtrSTdaOm2hqbY5evI3ReeRDcs30O0BzRSlavCZRDn0Y/tM7/Fn/za5wTnOjj9XY/E4rvgF0JybaTapjZVTi+EnNXCn/x4oGSCBrXSLePRj0Fr31JJxyDAO4kF8GIXPeHZs50YB5hc1g3LZLz0Ix7N5yGWymU6lKkoxengcvDsKcwHDKqH2faWeIi6Tmq4BDAj96deR5jpUF6BQkvCH2cE8PkoDiraI9WMs7dXPv9Trtnvw/aRwIPwAAA=="
+    }
+  },
+  "seviche": {
+    "desktop": {
+      "width": 2880,
+      "height": 1800,
+      "avif": [
+        {
+          "src": "/work/seviche/desktop-640.c29a83831b.avif",
+          "width": 640,
+          "bytes": 14048
+        },
+        {
+          "src": "/work/seviche/desktop-1024.f27bba95ca.avif",
+          "width": 1024,
+          "bytes": 26321
+        },
+        {
+          "src": "/work/seviche/desktop-1600.494aa92d43.avif",
+          "width": 1600,
+          "bytes": 44138
+        },
+        {
+          "src": "/work/seviche/desktop-2400.ed44b8475e.avif",
+          "width": 2400,
+          "bytes": 68552
+        }
+      ],
+      "webp": [
+        {
+          "src": "/work/seviche/desktop-640.21373fddbb.webp",
+          "width": 640,
+          "bytes": 17974
+        },
+        {
+          "src": "/work/seviche/desktop-1024.73fe232dff.webp",
+          "width": 1024,
+          "bytes": 33496
+        },
+        {
+          "src": "/work/seviche/desktop-1600.5e7797d4ad.webp",
+          "width": 1600,
+          "bytes": 57814
+        },
+        {
+          "src": "/work/seviche/desktop-2400.58594e18a8.webp",
+          "width": 2400,
+          "bytes": 91242
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAABwBACdASoYAA8APu1iqk2ppaQiMAgBMB2JZQDHFMgCdWojz3O+LrlWqMuIAAD+0LlSzTspYCSIJQ9IayovNp25Z/oOees10nF6k6p7uNs16tbOiSJ0pkWxsnB73snUVZlA4xC0xf4CogAA"
+    },
+    "mobile": {
+      "width": 1170,
+      "height": 2532,
+      "avif": [
+        {
+          "src": "/work/seviche/mobile-390.818d11e4ba.avif",
+          "width": 390,
+          "bytes": 16969
+        },
+        {
+          "src": "/work/seviche/mobile-780.9efa2e5280.avif",
+          "width": 780,
+          "bytes": 36414
+        }
+      ],
+      "webp": [
+        {
+          "src": "/work/seviche/mobile-390.b735cbd10d.webp",
+          "width": 390,
+          "bytes": 21364
+        },
+        {
+          "src": "/work/seviche/mobile-780.abcb4d8b10.webp",
+          "width": 780,
+          "bytes": 47110
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAAAwBwCdASoYADQAPuFepU2opSOiN/gIARAcCWUAxa1TOyQPlCq9cIFnxYig8aVVPlgzTicIZAHMfzGBpKJAId9YcoAA/VB/c1JHSasELWyOFcUj9kGYM0gd8a9nU97IEX8QPk6SpSeyHa2wNYXpR7p1sXlZLV4d0mINJaM1PE4l08YPeTeh8BsnU4d7JDfu/+3oVKyOGfpjZS+zlQO2yIkeYKChdH3m9rNNKiMERoQWzOGvAHPLwN6F9B8W2YAtOwIDF3qdTM0d0SzXHjmC29+a/4AAAA=="
+    },
+    "page": {
+      "width": 1440,
+      "height": 7200,
+      "avif": [
+        {
+          "src": "/work/seviche/page-760.f8aa490a00.avif",
+          "width": 760,
+          "bytes": 72062
+        },
+        {
+          "src": "/work/seviche/page-1200.c06b1fc2e4.avif",
+          "width": 1200,
+          "bytes": 135395
+        }
+      ],
+      "webp": [
+        {
+          "src": "/work/seviche/page-760.8a4816e719.webp",
+          "width": 760,
+          "bytes": 106528
+        },
+        {
+          "src": "/work/seviche/page-1200.5bfc9fa2ec.webp",
+          "width": 1200,
+          "bytes": 196774
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRp4BAABXRUJQVlA4IJIBAAAQCwCdASoYAHgAPu1kp02ppaOiMfcbaTAdiWUAzbhmL/4Biog9bk//rzBi8OtgVgp8VhnAZyMouB5lLpB3pqXHxFDLp4SH2PrAAM7fl8KzDw26ooDJrlaNbcnatj5yDOwAAP7pSSt1wK+a7CWNq/We8b1sBgbPDzxfcKUFqz/YYUCMmBU3pclo4vz2NhM1/ov+HKNULftAU9TiaKOKCu2xwLOMcncIAZPFgoFBGztJJd/nHJk4UJD/KSbVJSpEz9Rv5kfXOmiY6lFnuAJLzmrsF/gCnfKemdhNC2xRF0tEUTQhxSXxKVbaLkfUX1XjoxzMWLVO9e6GcijofA6AidcEBeflX4UIj/cZfMT7NXEgKT4ghb3+7qUALqat+C6AMI4K0NqsC2QnAPJutYMEU2d4cZR2lZvcS6vDQyqzRheDVJwxFzKR5cSGeVZKJ2iJ+ce1fT6GBUjnmx5/MR+HfX/7MimuIEGUs26+1yL0YDPPLj5Uq2piUwxh2g03gByvYrxJ09Xu8UDcIt6anselG0gUAAA="
+    }
+  },
+  "varanese": {
+    "desktop": {
+      "width": 2880,
+      "height": 1800,
+      "avif": [
+        {
+          "src": "/work/varanese/desktop-640.283a1bab76.avif",
+          "width": 640,
+          "bytes": 22610
+        },
+        {
+          "src": "/work/varanese/desktop-1024.6d0ae74174.avif",
+          "width": 1024,
+          "bytes": 45771
+        },
+        {
+          "src": "/work/varanese/desktop-1600.0ed3b2079d.avif",
+          "width": 1600,
+          "bytes": 81782
+        },
+        {
+          "src": "/work/varanese/desktop-2400.5e1300c3e4.avif",
+          "width": 2400,
+          "bytes": 130442
+        }
+      ],
+      "webp": [
+        {
+          "src": "/work/varanese/desktop-640.9a4abc63e9.webp",
+          "width": 640,
+          "bytes": 31222
+        },
+        {
+          "src": "/work/varanese/desktop-1024.d4a8c5e6f1.webp",
+          "width": 1024,
+          "bytes": 61292
+        },
+        {
+          "src": "/work/varanese/desktop-1600.b157d028ec.webp",
+          "width": 1600,
+          "bytes": 106440
+        },
+        {
+          "src": "/work/varanese/desktop-2400.4d6d3d04c2.webp",
+          "width": 2400,
+          "bytes": 171908
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACwAwCdASoYAA8APu1iqk2ppaQiMAgBMB2JZQC7ABg7+1YctlP3QAD+5f/e/4AZZ5vKGBQi67VNXlmW3/bNQ6k8acwiNo5sKYGs2foUDjPPyDiuX5q8XHCDiAA="
+    },
+    "mobile": {
+      "width": 1170,
+      "height": 2532,
+      "avif": [
+        {
+          "src": "/work/varanese/mobile-390.8d453045f8.avif",
+          "width": 390,
+          "bytes": 26062
+        },
+        {
+          "src": "/work/varanese/mobile-780.d96cb5e6e8.avif",
+          "width": 780,
+          "bytes": 57145
+        }
+      ],
+      "webp": [
+        {
+          "src": "/work/varanese/mobile-390.47322b17f0.webp",
+          "width": 390,
+          "bytes": 38646
+        },
+        {
+          "src": "/work/varanese/mobile-780.dd875391e5.webp",
+          "width": 780,
+          "bytes": 83588
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRggBAABXRUJQVlA4IPwAAADwBwCdASoYADQAPtlapU2oJaOiN/gMAQAbCWUArDQiAeQVnGXS49v1j3ZDVsxQXsfSuvFa2Wxb8b56+zocv2G/nZjVkUPgAgAA/unjIJ1AVgqqub26H5FaG0XzlEKTxoMwENkFg3nsIppSY0488aCAH330o7NMwW1+Fe4ydmenx3Uw/FzfA3Dpoc8eMc1sdtvoQj4oMEh8mumOPlUo6NJ54xgPNnL9+tDUPfNnTcOBeO9MY00IAn6xC7YrHreVSQAs7dtXFZW9Xzc6cYIyRbukrUph5BnYe+gCb+pxjrkXtJ8k+fX4j0PVtkedvL2Sz/zn71PJIkAAHJcAAAA="
+    },
+    "page": {
+      "width": 1440,
+      "height": 7200,
+      "avif": [
+        {
+          "src": "/work/varanese/page-760.1dbbe7501a.avif",
+          "width": 760,
+          "bytes": 123407
+        },
+        {
+          "src": "/work/varanese/page-1200.7e17dca368.avif",
+          "width": 1200,
+          "bytes": 225558
+        }
+      ],
+      "webp": [
+        {
+          "src": "/work/varanese/page-760.75afe19dde.webp",
+          "width": 760,
+          "bytes": 187914
+        },
+        {
+          "src": "/work/varanese/page-1200.dcba0f329a.webp",
+          "width": 1200,
+          "bytes": 347574
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRs4BAABXRUJQVlA4IMIBAACQDACdASoYAHgAPuFcpE2opSOiM/ZuqRAcCWcAzF+D3fZ3rRyzPtRbmHT2xxXuUgvkOfuLXOnonpfvKM0NW5w9GQpfGUred/gl6hySy4KQymyC6lmX2IWZQ1bJ1iset7189wM2En/r+Y5HbdlQAP7sN11BR4DrwVtwysHUurd/AxwnNA7spJnNPvpgEKOmNMSy7yVPpgj9rPWKlm33OQyxxTIWPUo38O6aa5TCr2tQ6J7hZgGc/GRBSnJgKJYTn8NmIeUpzGLnOssEUivjuA79BrwjqgOShWaKW0kV8D1A70indUorIpcXdRAKXzs2cClKkypb80v1NOhc0axxEmCIgCb1LMvSlBv80045qNW3azgCM0UwXDIdPy0bFEC4Wgis7Di+1dauV0st1+YP8bORapKb68j5qLdLhsVHDLmw1CcYNkofTDH986UVO8yIbJJ5ZJFm7Ez0IByrCrzEBOfo9SQtPIUheTUsXp3gZvBi7+MB9a0e5QS1d8dvvzDRhIIlqyOVkDdC97yA0M9rnRcvWFGZnYdJ55kkblr/ADUSabze3jHCtdJyAq71NjlS7x3iiS9qExQqpDX8sDQjbw/UAAA="
+    }
+  },
+  "wild-swann": {
+    "desktop": {
+      "width": 2880,
+      "height": 1800,
+      "avif": [
+        {
+          "src": "/work/wild-swann/desktop-640.e40225338b.avif",
+          "width": 640,
+          "bytes": 19757
+        },
+        {
+          "src": "/work/wild-swann/desktop-1024.240c1d2efd.avif",
+          "width": 1024,
+          "bytes": 39855
+        },
+        {
+          "src": "/work/wild-swann/desktop-1600.a2ed3ccaae.avif",
+          "width": 1600,
+          "bytes": 71879
+        },
+        {
+          "src": "/work/wild-swann/desktop-2400.cca1dbf812.avif",
+          "width": 2400,
+          "bytes": 116619
+        }
+      ],
+      "webp": [
+        {
+          "src": "/work/wild-swann/desktop-640.dcb04e65b6.webp",
+          "width": 640,
+          "bytes": 27276
+        },
+        {
+          "src": "/work/wild-swann/desktop-1024.7b1b0ccdc3.webp",
+          "width": 1024,
+          "bytes": 55242
+        },
+        {
+          "src": "/work/wild-swann/desktop-1600.680318e8da.webp",
+          "width": 1600,
+          "bytes": 97178
+        },
+        {
+          "src": "/work/wild-swann/desktop-2400.ad512fe2ec.webp",
+          "width": 2400,
+          "bytes": 154880
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQBACdASoYAA8APu1kq04ppaQiMAgBMB2JZQCw7B5fXs+5p+nhACo1AAD+7udMXi9u5pRjhPGSaoqEJh6ipKHmvqhJi/+0ULTKKkzYnwQBXa52lLoBcJdOyHsAAA=="
+    },
+    "mobile": {
+      "width": 1170,
+      "height": 2532,
+      "avif": [
+        {
+          "src": "/work/wild-swann/mobile-390.a7759b010b.avif",
+          "width": 390,
+          "bytes": 16405
+        },
+        {
+          "src": "/work/wild-swann/mobile-780.8d6994b766.avif",
+          "width": 780,
+          "bytes": 35353
+        }
+      ],
+      "webp": [
+        {
+          "src": "/work/wild-swann/mobile-390.fd0f33a7c3.webp",
+          "width": 390,
+          "bytes": 22914
+        },
+        {
+          "src": "/work/wild-swann/mobile-780.1a6c29d227.webp",
+          "width": 780,
+          "bytes": 49540
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAACwBQCdASoYADQAPt1Wpk2opKOiN/qoARAbiWUAx2weOurB7CWUWxYt3yMuWbcjKXcyO1+4ghAA/u+HK5T+Kda1Mj9OuuDOKjRzigjaKexn0FZlKDUViFWwHxtudXNuG9lTHHEkxKv4UOiw4NUC19cZQVieLJL9NwxOiqoFFoIFwy5KN/xrK98qAUS4ls+FUXgbLDj0F6bJ9LO854bAlx4lcRXVch0tzGiEq1uFbFMFpdAA"
+    },
+    "page": {
+      "width": 1440,
+      "height": 7200,
+      "avif": [
+        {
+          "src": "/work/wild-swann/page-760.2be8c93c80.avif",
+          "width": 760,
+          "bytes": 87258
+        },
+        {
+          "src": "/work/wild-swann/page-1200.c0c5f7c0c1.avif",
+          "width": 1200,
+          "bytes": 162341
+        }
+      ],
+      "webp": [
+        {
+          "src": "/work/wild-swann/page-760.a60b5e6474.webp",
+          "width": 760,
+          "bytes": 130472
+        },
+        {
+          "src": "/work/wild-swann/page-1200.da0481a7f5.webp",
+          "width": 1200,
+          "bytes": 242730
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRowBAABXRUJQVlA4IIABAAAwCQCdASoYAHgAPu1irE+ppSQiMfHLaTAdiWUAyRAmvMAVBgVmtbFv5DFXVvhHcLjIB3PBsUuZiDwUtNkqPiLPzFOzb47Jsqr8vTosRATHeHEgAP7y4qZ0HiG8aMAJ3FmjxwwNVcnmdwzczkV6I9BV2HcDYDK+9tQCCwv++XUjahjZMG36T8wKUtxGlWnh4QIE3Lb13HL+RcD/kPy2PZKSdqIQXtFSvBhLnEsizc2CIeJ/M2mmu00A2L3mMMqveClKLJJ+zPykzidxXLUXfd19T3ZSTfq38N5mnXVtN9f86yjQ0xxjVeG7WMmLM/AyouHZKWeOLOqbHrOKc0/pbqjouyizBOw2AyTjGA5B8xvdPowtjfZbuaItcERE0gfDvAY0SPYLlMi3iN2FR3ff8sP6qh9BistwSkmjJ9mGht6Vv/XAsVucytg5B6uRVkDsdHWoANbhatLcUnkMdtyzIlvqJjnyGFIJhSbNG6SSowNN21QQsx8ljNIvIYXjMF0MAAA="
+    }
+  }
+}

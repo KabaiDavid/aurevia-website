@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#050608" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="author" content="AUREVIA Development Technologies" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <!--app-preload-->
+    <!--app-head-->
+    <script>
+      // Progressive enhancement: hide reveal targets only when scripts run,
+      // and give everything back if the app has not started within 5 s.
+      (function () {
+        var d = document.documentElement;
+        d.classList.add('js');
+        setTimeout(function () {
+          if (!window.__AUREVIA_READY__) d.classList.remove('js');
+        }, 5000);
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="intro-aperture" aria-hidden="true">
+      <div class="intro-aperture__half intro-aperture__half--top"></div>
+      <div class="intro-aperture__half intro-aperture__half--bottom"></div>
+      <div class="intro-aperture__line"></div>
+    </div>
+    <div id="root"><!--app-html--></div>
+    <noscript><style>.intro-aperture{display:none}</style></noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

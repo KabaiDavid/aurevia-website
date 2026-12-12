@@ -1,0 +1,208 @@
+/* ── 06 Technology & innovation ───────────────────────────────────── */
+
+.section {
+  position: relative;
+  padding-block: clamp(100px, 16vh, 200px) clamp(90px, 14vh, 180px);
+}
+
+.head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 420px);
+  grid-template-areas:
+    'label label'
+    'title intro';
+  align-items: end;
+  gap: clamp(20px, 3vh, 32px) 64px;
+  padding-bottom: clamp(40px, 7vh, 80px);
+}
+.head > :first-child {
+  grid-area: label;
+}
+.title {
+  grid-area: title;
+  font-stretch: 125%;
+  font-weight: 760;
+  /* the second term keeps "TECHNOLOGY" inside the narrowest phones */
+  font-size: min(clamp(40px, 6.4vw, 124px), calc((100vw - 2 * var(--pad)) / 7.6));
+  line-height: 0.86;
+  letter-spacing: -0.045em;
+  text-transform: uppercase;
+  color: var(--platinum);
+}
+.intro {
+  grid-area: intro;
+  color: var(--silver);
+  font-size: clamp(16px, 1.15vw, 18px);
+  padding-bottom: 0.4em;
+}
+
+/* ── Lab: shader + readout ────────────────────────────────────────── */
+.lab {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  gap: 2px;
+}
+.field {
+  position: relative;
+  min-height: clamp(340px, 52vh, 600px);
+  background: #0c0e11;
+  box-shadow: inset 0 0 0 1px var(--line);
+  overflow: hidden;
+}
+.canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.canvas[data-failed] {
+  background:
+    repeating-radial-gradient(circle at 40% 55%, transparent 0 22px, rgb(231 233 236 / 0.12) 22px 23px),
+    #0c0e11;
+}
+.fieldLabel,
+.fieldHint {
+  position: absolute;
+  color: var(--titanium);
+  pointer-events: none;
+}
+.fieldLabel {
+  left: 20px;
+  bottom: 18px;
+}
+.fieldHint {
+  right: 20px;
+  top: 18px;
+  color: var(--blue-hi);
+}
+@media (hover: none) {
+  .fieldHint {
+    display: none;
+  }
+}
+
+.panel {
+  display: grid;
+  align-content: start;
+  gap: 22px;
+  padding: clamp(24px, 3vw, 40px);
+  background: var(--graphite-1);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.panelTitle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--platinum);
+}
+.liveDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--blue);
+  box-shadow: 0 0 10px var(--blue);
+  animation: live 2.2s ease-in-out infinite;
+}
+@keyframes live {
+  50% {
+    opacity: 0.35;
+  }
+}
+.readings {
+  display: grid;
+}
+.reading {
+  display: grid;
+  gap: 6px;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+}
+.reading dt {
+  color: var(--titanium);
+  font-size: 10px;
+}
+.reading dd {
+  margin: 0;
+  font-stretch: 104%;
+  font-weight: 560;
+  font-size: 15px;
+  line-height: 1.35;
+  color: var(--platinum);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.panelNote {
+  color: var(--titanium);
+  font-size: 9.5px;
+  line-height: 1.6;
+}
+
+/* ── Specs ────────────────────────────────────────────────────────── */
+.specs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: clamp(56px, 10vh, 120px);
+  border-top: 1px solid var(--line);
+}
+.group {
+  display: grid;
+  align-content: start;
+  gap: 18px;
+  padding: 28px 28px 40px 0;
+  border-bottom: 1px solid var(--line);
+}
+.group:not(:nth-child(3n + 1)) {
+  padding-left: 28px;
+  border-left: 1px solid var(--line);
+}
+.groupIndex {
+  color: var(--blue-hi);
+}
+.groupIndex span {
+  color: var(--silver);
+}
+.items {
+  display: grid;
+  gap: 8px;
+}
+.items li {
+  font-stretch: 108%;
+  font-weight: 560;
+  font-size: clamp(17px, 1.35vw, 22px);
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--platinum);
+}
+
+@media (max-width: 1100px) {
+  .head {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'label' 'title' 'intro';
+  }
+  .lab {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .specs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .group:not(:nth-child(3n + 1)) {
+    padding-left: 0;
+    border-left: 0;
+  }
+  .group:nth-child(2n) {
+    padding-left: 28px;
+    border-left: 1px solid var(--line);
+  }
+}
+@media (max-width: 560px) {
+  .specs {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .group:nth-child(2n) {
+    padding-left: 0;
+    border-left: 0;
+  }
+  .field {
+    min-height: 320px;
+  }
+}

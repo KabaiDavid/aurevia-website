@@ -1,0 +1,11 @@
+# Cloudflare Pages project configuration.
+# Build command: npm run build — output directory: dist — Functions: ./functions
+name = "aurevia-website"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-12-01"
+
+# Optional: store and rate-limit contact submissions in Workers KV.
+# Create a namespace, then uncomment and set its id:
+# [[kv_namespaces]]
+# binding = "CONTACT_SUBMISSIONS"
+# id = "<your KV namespace id>"
